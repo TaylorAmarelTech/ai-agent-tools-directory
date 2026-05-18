@@ -344,6 +344,19 @@ PROVIDERS: list[Provider] = [
         github_url="https://github.com/unclecode/crawl4ai",
         signup_url="https://crawl4ai.com",
     ),
+    Provider(
+        name="TweetClaw",
+        tier=Tier.free, category=Category.tool_platform,
+        endpoint="", env_key="", auth_style="none",
+        free_limits="Open source plugin; Xquik API key required",
+        features=["x_twitter", "tweet_search", "followers", "webhooks"],
+        languages=["javascript", "typescript"],
+        install_command="openclaw plugins install @xquik/tweetclaw",
+        github_url="https://github.com/Xquik-dev/tweetclaw",
+        signup_url="https://github.com/Xquik-dev/tweetclaw",
+        supports_mcp=True,
+        notes="OpenClaw plugin for X/Twitter agent workflows through Xquik.",
+    ),
 
     # Vector Databases (OSS)
     Provider(

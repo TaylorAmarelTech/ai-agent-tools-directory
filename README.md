@@ -1,8 +1,8 @@
 # 🤖 AI Agent Tools & Frameworks — API Directory
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
-![Providers](https://img.shields.io/badge/providers-82-green)
-![Free](https://img.shields.io/badge/free_tools-46-brightgreen)
+![Providers](https://img.shields.io/badge/providers-83-green)
+![Free](https://img.shields.io/badge/free_tools-47-brightgreen)
 ![Categories](https://img.shields.io/badge/categories-18-purple)
 
 > **The most comprehensive directory of AI agent tools, frameworks, and APIs.**
@@ -110,70 +110,71 @@ print(response.choices[0].message)
 | 16 | [Selenium](https://www.selenium.dev) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
 | 17 | [Browser Use](https://browser-use.com) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
 | 18 | [Crawl4AI](https://crawl4ai.com) | Web Scraping | Truly Free / Open Source | Unlimited (OSS) |
-| 19 | [ChromaDB](https://www.trychroma.com) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 20 | [FAISS](https://faiss.ai) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 21 | [Milvus](https://milvus.io) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 22 | [Qdrant](https://qdrant.tech) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 23 | [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | Truly Free / Open Source | Unlimited (OSS, needs Postgres) |
-| 24 | [Mem0](https://mem0.ai) | Memory & State | Truly Free / Open Source | Unlimited (OSS) |
-| 25 | [Langfuse](https://langfuse.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (self-hosted) |
-| 26 | [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (OSS) |
-| 27 | [LiteLLM](https://litellm.ai) | AI Gateways & Routers | Truly Free / Open Source | Unlimited (OSS) |
-| 28 | [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | Truly Free / Open Source | Unlimited (OSS) |
-| 29 | [n8n](https://n8n.io) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
-| 30 | [Dify](https://dify.ai) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
-| 31 | [Flowise](https://flowiseai.com) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
-| 32 | [LangSmith](https://smith.langchain.com) | Observability & Tracing | Generous Free Tier | 5k traces/mo |
-| 33 | [Tavily](https://tavily.com) | Search APIs | Generous Free Tier | 1,000 searches/mo |
-| 34 | [Serper](https://serper.dev) | Search APIs | Generous Free Tier | 2,500 searches free |
-| 35 | [Brave Search API](https://brave.com/search/api) | Search APIs | Generous Free Tier | 2,000 queries/mo |
-| 36 | [Exa](https://exa.ai) | Search APIs | Generous Free Tier | 1,000 searches/mo |
-| 37 | [Browserbase](https://www.browserbase.com) | Browser Automation | Generous Free Tier | Free tier available |
-| 38 | [Pinecone](https://www.pinecone.io) | Vector Databases | Generous Free Tier | Free starter plan (1 index) |
-| 39 | [Weaviate Cloud](https://weaviate.io) | Vector Databases | Generous Free Tier | Free sandbox cluster |
-| 40 | [Composio](https://composio.dev) | Tool Platforms | Generous Free Tier | Free tier (100+ tool integrations) |
-| 41 | [Toolhouse](https://toolhouse.ai) | Tool Platforms | Generous Free Tier | Free tier available |
-| 42 | [E2B](https://e2b.dev) | Code Sandboxes | Generous Free Tier | 100 sandbox hrs/mo |
-| 43 | [Helicone](https://helicone.ai) | Observability & Tracing | Generous Free Tier | 100k requests/mo |
-| 44 | [Jina Reader](https://jina.ai/reader) | Web Scraping | Generous Free Tier | Free (rate-limited) |
-| 45 | [AgentOps](https://agentops.ai) | Agent-as-a-Service | Generous Free Tier | Free tier (1k events/day) |
-| 46 | [Zep Cloud](https://www.getzep.com) | Memory & State | Generous Free Tier | Free tier available |
-| 47 | [OpenAI](https://platform.openai.com) | LLM Providers | Free Credits on Signup | $5-$18 free credits |
-| 48 | [Anthropic](https://console.anthropic.com) | LLM Providers | Free Credits on Signup | $5 free credits |
-| 49 | [Google Gemini](https://aistudio.google.com) | LLM Providers | Free Credits on Signup | Free tier (15 RPM) |
-| 50 | [Groq](https://console.groq.com) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
-| 51 | [Together AI](https://api.together.xyz) | LLM Providers | Free Credits on Signup | $5 free credits |
-| 52 | [Fireworks AI](https://fireworks.ai) | LLM Providers | Free Credits on Signup | $1 free credits |
-| 53 | [Cohere](https://dashboard.cohere.com) | LLM Providers | Free Credits on Signup | Trial API keys (rate-limited) |
-| 54 | [Mistral](https://console.mistral.ai) | LLM Providers | Free Credits on Signup | Free tier available |
-| 55 | [DeepSeek](https://platform.deepseek.com) | LLM Providers | Free Credits on Signup | Free credits on signup |
-| 56 | [Cerebras](https://cloud.cerebras.ai) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
-| 57 | [Firecrawl](https://firecrawl.dev) | Web Scraping | Free Credits on Signup | 500 pages free |
-| 58 | [SerpAPI](https://serpapi.com) | Search APIs | Free Credits on Signup | 100 searches/mo |
-| 59 | [Dify Cloud](https://cloud.dify.ai) | Workflow Automation | Freemium | 200 msg credits on signup |
-| 60 | [n8n Cloud](https://n8n.io/cloud) | Workflow Automation | Freemium | Free starter plan |
-| 61 | [Zapier AI Actions](https://zapier.com) | Workflow Automation | Freemium | Free tier (limited actions) |
-| 62 | [Relevance AI](https://relevanceai.com) | Agent-as-a-Service | Freemium | Free tier (100 credits/day) |
-| 63 | [Apify](https://apify.com) | Web Scraping | Freemium | $5 free credits/mo |
-| 64 | [ElevenLabs](https://elevenlabs.io) | Voice Agents | Freemium | 10k chars/mo free |
-| 65 | [Retell AI](https://www.retellai.com) | Voice Agents | Freemium | $10 free credits |
-| 66 | [Modal](https://modal.com) | Compute Platforms | Pay-per-Use | $30 free/mo compute |
-| 67 | [Replicate](https://replicate.com) | Compute Platforms | Pay-per-Use | Pay-per-use |
-| 68 | [RunPod](https://www.runpod.io) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
-| 69 | [Lambda](https://lambdalabs.com) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
-| 70 | [Vapi](https://vapi.ai) | Voice Agents | Pay-per-Use | Pay-per-minute |
-| 71 | [LiveKit](https://livekit.io) | Voice Agents | Pay-per-Use | Pay-per-use |
-| 72 | [Scale AI](https://scale.com) | Agent-as-a-Service | Pay-per-Use | Pay-per-use |
-| 73 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | Routers / Aggregators | Free models available |
-| 74 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
-| 75 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 76 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
-| 77 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 78 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 79 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 80 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 81 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
-| 82 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 19 | [TweetClaw](https://github.com/Xquik-dev/tweetclaw) | Tool Platforms | Truly Free / Open Source | Open source plugin; Xquik API key required |
+| 20 | [ChromaDB](https://www.trychroma.com) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 21 | [FAISS](https://faiss.ai) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 22 | [Milvus](https://milvus.io) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 23 | [Qdrant](https://qdrant.tech) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 24 | [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | Truly Free / Open Source | Unlimited (OSS, needs Postgres) |
+| 25 | [Mem0](https://mem0.ai) | Memory & State | Truly Free / Open Source | Unlimited (OSS) |
+| 26 | [Langfuse](https://langfuse.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (self-hosted) |
+| 27 | [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (OSS) |
+| 28 | [LiteLLM](https://litellm.ai) | AI Gateways & Routers | Truly Free / Open Source | Unlimited (OSS) |
+| 29 | [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | Truly Free / Open Source | Unlimited (OSS) |
+| 30 | [n8n](https://n8n.io) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
+| 31 | [Dify](https://dify.ai) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
+| 32 | [Flowise](https://flowiseai.com) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
+| 33 | [LangSmith](https://smith.langchain.com) | Observability & Tracing | Generous Free Tier | 5k traces/mo |
+| 34 | [Tavily](https://tavily.com) | Search APIs | Generous Free Tier | 1,000 searches/mo |
+| 35 | [Serper](https://serper.dev) | Search APIs | Generous Free Tier | 2,500 searches free |
+| 36 | [Brave Search API](https://brave.com/search/api) | Search APIs | Generous Free Tier | 2,000 queries/mo |
+| 37 | [Exa](https://exa.ai) | Search APIs | Generous Free Tier | 1,000 searches/mo |
+| 38 | [Browserbase](https://www.browserbase.com) | Browser Automation | Generous Free Tier | Free tier available |
+| 39 | [Pinecone](https://www.pinecone.io) | Vector Databases | Generous Free Tier | Free starter plan (1 index) |
+| 40 | [Weaviate Cloud](https://weaviate.io) | Vector Databases | Generous Free Tier | Free sandbox cluster |
+| 41 | [Composio](https://composio.dev) | Tool Platforms | Generous Free Tier | Free tier (100+ tool integrations) |
+| 42 | [Toolhouse](https://toolhouse.ai) | Tool Platforms | Generous Free Tier | Free tier available |
+| 43 | [E2B](https://e2b.dev) | Code Sandboxes | Generous Free Tier | 100 sandbox hrs/mo |
+| 44 | [Helicone](https://helicone.ai) | Observability & Tracing | Generous Free Tier | 100k requests/mo |
+| 45 | [Jina Reader](https://jina.ai/reader) | Web Scraping | Generous Free Tier | Free (rate-limited) |
+| 46 | [AgentOps](https://agentops.ai) | Agent-as-a-Service | Generous Free Tier | Free tier (1k events/day) |
+| 47 | [Zep Cloud](https://www.getzep.com) | Memory & State | Generous Free Tier | Free tier available |
+| 48 | [OpenAI](https://platform.openai.com) | LLM Providers | Free Credits on Signup | $5-$18 free credits |
+| 49 | [Anthropic](https://console.anthropic.com) | LLM Providers | Free Credits on Signup | $5 free credits |
+| 50 | [Google Gemini](https://aistudio.google.com) | LLM Providers | Free Credits on Signup | Free tier (15 RPM) |
+| 51 | [Groq](https://console.groq.com) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
+| 52 | [Together AI](https://api.together.xyz) | LLM Providers | Free Credits on Signup | $5 free credits |
+| 53 | [Fireworks AI](https://fireworks.ai) | LLM Providers | Free Credits on Signup | $1 free credits |
+| 54 | [Cohere](https://dashboard.cohere.com) | LLM Providers | Free Credits on Signup | Trial API keys (rate-limited) |
+| 55 | [Mistral](https://console.mistral.ai) | LLM Providers | Free Credits on Signup | Free tier available |
+| 56 | [DeepSeek](https://platform.deepseek.com) | LLM Providers | Free Credits on Signup | Free credits on signup |
+| 57 | [Cerebras](https://cloud.cerebras.ai) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
+| 58 | [Firecrawl](https://firecrawl.dev) | Web Scraping | Free Credits on Signup | 500 pages free |
+| 59 | [SerpAPI](https://serpapi.com) | Search APIs | Free Credits on Signup | 100 searches/mo |
+| 60 | [Dify Cloud](https://cloud.dify.ai) | Workflow Automation | Freemium | 200 msg credits on signup |
+| 61 | [n8n Cloud](https://n8n.io/cloud) | Workflow Automation | Freemium | Free starter plan |
+| 62 | [Zapier AI Actions](https://zapier.com) | Workflow Automation | Freemium | Free tier (limited actions) |
+| 63 | [Relevance AI](https://relevanceai.com) | Agent-as-a-Service | Freemium | Free tier (100 credits/day) |
+| 64 | [Apify](https://apify.com) | Web Scraping | Freemium | $5 free credits/mo |
+| 65 | [ElevenLabs](https://elevenlabs.io) | Voice Agents | Freemium | 10k chars/mo free |
+| 66 | [Retell AI](https://www.retellai.com) | Voice Agents | Freemium | $10 free credits |
+| 67 | [Modal](https://modal.com) | Compute Platforms | Pay-per-Use | $30 free/mo compute |
+| 68 | [Replicate](https://replicate.com) | Compute Platforms | Pay-per-Use | Pay-per-use |
+| 69 | [RunPod](https://www.runpod.io) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
+| 70 | [Lambda](https://lambdalabs.com) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
+| 71 | [Vapi](https://vapi.ai) | Voice Agents | Pay-per-Use | Pay-per-minute |
+| 72 | [LiveKit](https://livekit.io) | Voice Agents | Pay-per-Use | Pay-per-use |
+| 73 | [Scale AI](https://scale.com) | Agent-as-a-Service | Pay-per-Use | Pay-per-use |
+| 74 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | Routers / Aggregators | Free models available |
+| 75 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
+| 76 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 77 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 78 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 79 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 80 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 81 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 82 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
+| 83 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
 
 ## Truly Free / Open Source
 
@@ -197,6 +198,7 @@ print(response.choices[0].message)
 | [Selenium](https://www.selenium.dev) | Browser Automation | Unlimited (OSS) | `pip install selenium` | browser, scraping, testing |
 | [Browser Use](https://browser-use.com) | Browser Automation | Unlimited (OSS) | `pip install browser-use` | browser, agents, vision |
 | [Crawl4AI](https://crawl4ai.com) | Web Scraping | Unlimited (OSS) | `pip install crawl4ai` | scraping, markdown |
+| [TweetClaw](https://github.com/Xquik-dev/tweetclaw) | Tool Platforms | Open source plugin; Xquik API key required | `openclaw plugins install @xquik/tweetclaw` | x_twitter, tweet_search, followers, webhooks |
 | [ChromaDB](https://www.trychroma.com) | Vector Databases | Unlimited (OSS) | `pip install chromadb` | vector_store, embedding |
 | [FAISS](https://faiss.ai) | Vector Databases | Unlimited (OSS) | `pip install faiss-cpu` | vector_store |
 | [Milvus](https://milvus.io) | Vector Databases | Unlimited (OSS) | `pip install pymilvus` | vector_store, embedding, streaming |
@@ -299,7 +301,7 @@ print(response.choices[0].message)
 | Agent Frameworks | 8 | LangChain, LlamaIndex, CrewAI +5 more |
 | Multi-Agent Systems | 3 | AutoGen, MetaGPT, CAMEL |
 | Orchestration | 3 | LangGraph, Prefect, Temporal |
-| Tool Platforms | 2 | Composio, Toolhouse |
+| Tool Platforms | 3 | TweetClaw, Composio, Toolhouse |
 | Model Context Protocol | 1 | MCP SDK |
 | Code Sandboxes | 1 | E2B |
 | Browser Automation | 4 | Playwright, Selenium, Browser Use +1 more |
@@ -411,6 +413,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-**82 providers** across **18 categories** — Last generated: 2026-03-08 14:41 UTC
+**83 providers** across **18 categories** - Last generated: 2026-05-18 14:00 UTC
 
 Built with ❤️ by [Taylor Amarel](https://github.com/TaylorAmarelTech)
