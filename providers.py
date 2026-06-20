@@ -1048,6 +1048,22 @@ PROVIDERS: list[Provider] = [
         languages=["python"],
         signup_url="https://scale.com",
     ),
+    Provider(
+        name="Xquik",
+        tier=Tier.payg, category=Category.tool_platform,
+        endpoint="https://xquik.com/api/v1",
+        env_key="XQUIK_API_KEY", auth_style="x-api-key",
+        free_limits="Metered credits",
+        features=["tweet_search", "profiles", "publishing", "webhooks", "mcp"],
+        languages=["python", "javascript"],
+        install_command="pip install x-twitter-scraper",
+        package_name="x_twitter_scraper",
+        supports_mcp=True,
+        github_url="https://github.com/Xquik-dev/x-twitter-scraper-python",
+        signup_url="https://xquik.com",
+        test_endpoint="/account",
+        notes="Search X/Twitter data through REST SDKs, MCP, and webhooks.",
+    ),
 
     # ── Routers / Aggregators ─────────────────────────────────────────────
 
