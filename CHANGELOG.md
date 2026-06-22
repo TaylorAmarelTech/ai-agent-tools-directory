@@ -2,7 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.1.0] — 2025-03-08
+## [Unreleased]
+
+### Added
+- Add Xquik to the provider registry.
+
+## [0.1.0] - 2025-03-08
 
 ### Added
 - Initial release with 80+ AI agent tool providers

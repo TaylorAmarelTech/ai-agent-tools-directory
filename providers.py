@@ -1,5 +1,5 @@
 """
-AI Agent Tools & Frameworks — Provider Registry
+AI Agent Tools & Frameworks - Provider Registry
 Each Provider entry captures metadata, auth, install info, and runtime status.
 """
 
@@ -937,6 +937,18 @@ PROVIDERS: list[Provider] = [
         package_name="apify_client",
         signup_url="https://apify.com",
         test_endpoint="/acts",
+    ),
+    Provider(
+        name="Xquik",
+        tier=Tier.freemium, category=Category.web_scraping,
+        endpoint="https://xquik.com/api/v1",
+        env_key="XQUIK_API_KEY", auth_style="x-api-key",
+        free_limits="Free utility endpoints; active account required for data workflows",
+        features=["scraping", "mcp", "webhooks", "tool_calling"],
+        languages=["javascript", "python"],
+        supports_mcp=True,
+        github_url="https://github.com/Xquik-dev/x-twitter-scraper",
+        signup_url="https://docs.xquik.com",
     ),
     Provider(
         name="ElevenLabs",
