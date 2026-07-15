@@ -1189,6 +1189,20 @@ PROVIDERS: list[Provider] = [
         signup_url="https://github.com/oobabooga/text-generation-webui",
         test_endpoint="/v1/models",
     ),
+    Provider(
+        name="AgentServices",
+        tier=Tier.payg, category=Category.mcp,
+        endpoint="https://api.agentservices.to",
+        env_key="", auth_style="x402",
+        free_limits="x402 per-call micropayments (USDC on Base)",
+        features=["tool_calling", "agents", "mcp"],
+        languages=["python", "javascript"],
+        supports_mcp=True,
+        github_url="https://github.com/vbkotecha/aiservices-api",
+        signup_url="https://agentservices.to",
+        test_endpoint="/health",
+        notes="x402-native API marketplace: 54 services, 97 paths, 37 MCP tools. Pay-per-call via HTTP 402.",
+    ),
 ]
 
 
